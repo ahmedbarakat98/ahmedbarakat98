@@ -64,14 +64,6 @@
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ahmed-Barakat&show_icons=true&theme=radical" alt="Ahmed Barakat's GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmed-Barakat&theme=radical" alt="GitHub Streak" />
-</p>
-
----
-
 ### 🚀 Featured Projects
 | Project | Description | Tech |
 |----------|--------------|------|
